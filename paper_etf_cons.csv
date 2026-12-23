@@ -1,0 +1,2 @@
+timestamp_utc,trade_date_et,book_id,symbol,side,shares,notional_usd,ref_price,fill_price,slippage_bps,reg_fee_usd,realized_pnl_usd,cash_after_usd,equity_after_usd,client_order_id,alpaca_order_id
+2026-12-23T19:43:02.258491+00:00,2026-12-23,cons,BIL,BUY,27.385146,2499.99,91.285,91.29,0.55,0.0,0.0,0.01,2500.0,CONS-20261223-BIL-B-1-54980,4c804324-214b-4c9e-989d-fca0e226ec6c
