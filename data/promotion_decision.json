@@ -1,0 +1,76 @@
+{
+  "generated_at_utc": "2026-12-20 01:32:00 UTC",
+  "starting_equity_usd": 2500.0,
+  "backtest_mode": "SYNTHETIC_BLACK_SCHOLES_APPROXIMATION",
+  "any_promoted": false,
+  "promoted_strategies": [],
+  "strategies": {
+    "A": {
+      "name": "Vol-Squeeze Breakout Debit Spread",
+      "requires_level_3": true,
+      "promoted": false,
+      "locked_params": {
+        "kc_mult": 1.35,
+        "tp_multiple": 2.0,
+        "max_hold_days": 6
+      },
+      "wf_oos_cagr_pct": -41.34,
+      "wf_oos_expectancy_r": -0.2119,
+      "holdout_cagr_pct": -51.64,
+      "holdout_expectancy_r": -0.2108,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 1612.4,
+      "mc_p90_12m_equity_usd": 2345.05,
+      "failure_modes": [
+        "THETA_AND_STOP_BLEED_OOS: Walk-Forward OOS net expectancy is non-positive (-0.212R, PF=0.41).",
+        "NEGATIVE_BLIND_HOLDOUT_EXPECTANCY: Untouched 18m holdout expectancy is -0.211R (PF=0.38).",
+        "PARAMETER_FRAGILITY: Baseline pre-holdout expectancy is non-positive.",
+        "INSUFFICIENT_ASYMMETRIC_UPSIDE: Strategy CAGR (WF OOS -41.3%, Holdout -51.6%, MC Median 12m -35.5%) did not achieve >2x SPY CAGR (16.5% WF / 15.4% Holdout)."
+      ]
+    },
+    "B": {
+      "name": "Asymmetric Momentum Long Option",
+      "requires_level_3": false,
+      "promoted": false,
+      "locked_params": {
+        "breakout_len": 25,
+        "entry_delta": 0.44,
+        "trail_pct": 0.34
+      },
+      "wf_oos_cagr_pct": -5.07,
+      "wf_oos_expectancy_r": 0.0005,
+      "holdout_cagr_pct": -38.82,
+      "holdout_expectancy_r": -0.1647,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 1882.05,
+      "mc_p90_12m_equity_usd": 4438.96,
+      "failure_modes": [
+        "NEGATIVE_BLIND_HOLDOUT_EXPECTANCY: Untouched 18m holdout expectancy is -0.165R (PF=0.40).",
+        "PARAMETER_FRAGILITY: Fragile parameter peak: breakout_len (+15% -> 29) flipped expectancy negative (-0.006R).",
+        "INSUFFICIENT_ASYMMETRIC_UPSIDE: Strategy CAGR (WF OOS -5.1%, Holdout -38.8%, MC Median 12m -24.7%) did not achieve >2x SPY CAGR (16.5% WF / 15.4% Holdout)."
+      ]
+    },
+    "C": {
+      "name": "High-IV Regime Credit Spread",
+      "requires_level_3": true,
+      "promoted": false,
+      "locked_params": {
+        "ivr_min": 65.0,
+        "short_delta": 0.19,
+        "spread_width": 2.0
+      },
+      "wf_oos_cagr_pct": -2.1,
+      "wf_oos_expectancy_r": -0.0039,
+      "holdout_cagr_pct": -1.92,
+      "holdout_expectancy_r": 0.0055,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 2483.99,
+      "mc_p90_12m_equity_usd": 2804.48,
+      "failure_modes": [
+        "SPREAD_AND_FEE_DRAG: Walk-Forward OOS expectancy is -0.004R despite 78.5% win rate ($936 fee drag + 2-leg bid-ask crossing erodes capped credit/spread gains).",
+        "PARAMETER_FRAGILITY: Baseline pre-holdout expectancy is non-positive.",
+        "INSUFFICIENT_ASYMMETRIC_UPSIDE: Strategy CAGR (WF OOS -2.1%, Holdout -1.9%, MC Median 12m -0.6%) did not achieve >2x SPY CAGR (16.5% WF / 15.4% Holdout)."
+      ]
+    }
+  }
+}

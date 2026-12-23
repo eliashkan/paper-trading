@@ -1,0 +1,21 @@
+# Virtual environments & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local market cache & live paper ledgers
+data/cache/
+data/*.db
+data/*.db-journal
+data/*.csv
+_state/

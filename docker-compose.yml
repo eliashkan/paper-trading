@@ -1,0 +1,13 @@
+services:
+  options-paper-runner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: options-paper-runner
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ${HOME}/.config/alpaca:/home/trader/.config/alpaca:ro
+    command: ["--daemon", "--interval-seconds", "900"]

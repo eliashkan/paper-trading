@@ -1,0 +1,79 @@
+{
+  "probed_at_utc": "2026-12-20T01:11:59.530281+00:00",
+  "authenticated": true,
+  "auth_source": "cli_profile:paper",
+  "auth_mode": "oauth",
+  "account_status": "AccountStatus.ACTIVE",
+  "options_approved_level": 3,
+  "options_trading_level": 3,
+  "active_options_feed": "indicative",
+  "has_pre_2024_bars": false,
+  "has_8yr_option_history": false,
+  "historical_coverage_note": "Alpaca historical option bars begin Feb 2024 (~2.8 yrs) and free tier uses the 15-min delayed Indicative feed. Using 10-year Synthetic Black-Scholes Engine calibrated with empirical VRP, skew, and observed spread tiers for multi-regime validation.",
+  "backtest_mode": "SYNTHETIC_BLACK_SCHOLES_APPROXIMATION",
+  "symbol_spreads": {
+    "SPY": {
+      "contracts_sampled": 1239,
+      "median_half_spread_usd": 1.325,
+      "p25_half_spread_usd": 0.025,
+      "median_rel_spread_pct": 2.899,
+      "median_iv": 0.2009
+    },
+    "QQQ": {
+      "contracts_sampled": 973,
+      "median_half_spread_usd": 0.2255,
+      "p25_half_spread_usd": 0.075,
+      "median_rel_spread_pct": 2.985,
+      "median_iv": 0.2359
+    },
+    "IWM": {
+      "contracts_sampled": 1026,
+      "median_half_spread_usd": 0.4,
+      "p25_half_spread_usd": 0.03,
+      "median_rel_spread_pct": 2.134,
+      "median_iv": 0.3218
+    },
+    "TLT": {
+      "contracts_sampled": 156,
+      "median_half_spread_usd": 0.2375,
+      "p25_half_spread_usd": 0.01,
+      "median_rel_spread_pct": 11.989,
+      "median_iv": 0.1475
+    },
+    "GLD": {
+      "contracts_sampled": 739,
+      "median_half_spread_usd": 0.375,
+      "p25_half_spread_usd": 0.1,
+      "median_rel_spread_pct": 3.831,
+      "median_iv": 0.2791
+    },
+    "XLF": {
+      "contracts_sampled": 84,
+      "median_half_spread_usd": 0.4825,
+      "p25_half_spread_usd": 0.0987,
+      "median_rel_spread_pct": 21.976,
+      "median_iv": 0.1872
+    },
+    "SLV": {
+      "contracts_sampled": 431,
+      "median_half_spread_usd": 0.1,
+      "p25_half_spread_usd": 0.02,
+      "median_rel_spread_pct": 4.391,
+      "median_iv": 0.489
+    },
+    "EEM": {
+      "contracts_sampled": 186,
+      "median_half_spread_usd": 0.5975,
+      "p25_half_spread_usd": 0.15,
+      "median_rel_spread_pct": 19.717,
+      "median_iv": 0.295
+    },
+    "NVDA": {
+      "contracts_sampled": 280,
+      "median_half_spread_usd": 0.9625,
+      "p25_half_spread_usd": 0.0437,
+      "median_rel_spread_pct": 5.078,
+      "median_iv": 0.574
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "generated_at_utc": "2026-12-22 23:43:09 UTC",
+  "starting_equity_usd": 2500.0,
+  "holdout_reuse_note": "Same chronological 18m holdout window (2025-06-18..2026-12-18) used in Round 1; Round 2 evaluates structurally distinct hypotheses (45-90 DTE options & proven ETFs).",
+  "strict_2x_spy_promoted": [],
+  "risk_adjusted_outperformers": [],
+  "strategies": {
+    "D": {
+      "name": "45-75 DTE High-IV Credit Spread (21-DTE Manage)",
+      "family": "Options 45-90 DTE",
+      "locked_params": {
+        "ivr_min": 50.0,
+        "short_delta": 0.28,
+        "target_dte": 75
+      },
+      "wf_oos_cagr_pct": -9.17,
+      "wf_oos_max_dd_pct": 48.11,
+      "wf_oos_sharpe": -0.56,
+      "wf_oos_expectancy_r": -0.0315,
+      "wf_alt_label": "Alpaca $0.05/leg Fee",
+      "wf_alt_cagr_pct": 1.74,
+      "holdout_cagr_pct": -5.96,
+      "holdout_max_dd_pct": 30.5,
+      "holdout_sharpe": -0.19,
+      "holdout_alt_cagr_pct": 7.95,
+      "sensitivity_passed": false,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 2404.81,
+      "mc_p90_12m_equity_usd": 2702.55,
+      "beats_spy_risk_adj": false,
+      "promoted_strict": false,
+      "failure_modes": [
+        "NON_POSITIVE_WF_EXPECTANCY (-0.032R, CAGR -9.2%).",
+        "NON_POSITIVE_HOLDOUT_EXPECTANCY (-0.010R, CAGR -6.0%).",
+        "PARAMETER_FRAGILITY: Baseline pre-holdout expectancy is non-positive.",
+        "BELOW_2X_SPY_CAGR_HURDLE (WF -9.2%, HO -6.0%, MC Med -3.8% vs 2x SPY 33.0%)."
+      ]
+    },
+    "E": {
+      "name": "60-90 DTE Trend-Pullback Debit Spread",
+      "family": "Options 45-90 DTE",
+      "locked_params": {
+        "rsi_entry": 12.0,
+        "target_dte": 75,
+        "tp_multiple": 1.65
+      },
+      "wf_oos_cagr_pct": -9.62,
+      "wf_oos_max_dd_pct": 70.95,
+      "wf_oos_sharpe": -0.24,
+      "wf_oos_expectancy_r": -0.0293,
+      "wf_alt_label": "Alpaca $0.05/leg Fee",
+      "wf_alt_cagr_pct": -6.1,
+      "holdout_cagr_pct": 10.01,
+      "holdout_max_dd_pct": 26.73,
+      "holdout_sharpe": 0.49,
+      "holdout_alt_cagr_pct": 12.78,
+      "sensitivity_passed": false,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 2290.94,
+      "mc_p90_12m_equity_usd": 3452.39,
+      "beats_spy_risk_adj": false,
+      "promoted_strict": false,
+      "failure_modes": [
+        "NON_POSITIVE_WF_EXPECTANCY (-0.029R, CAGR -9.6%).",
+        "PARAMETER_FRAGILITY: Baseline pre-holdout expectancy is non-positive.",
+        "BELOW_2X_SPY_CAGR_HURDLE (WF -9.6%, HO +10.0%, MC Med -8.4% vs 2x SPY 33.0%)."
+      ]
+    },
+    "F": {
+      "name": "60-90 DTE Momentum Long Option",
+      "family": "Options 45-90 DTE",
+      "locked_params": {
+        "breakout_len": 22,
+        "target_dte": 90,
+        "trail_pct": 0.28
+      },
+      "wf_oos_cagr_pct": -6.7,
+      "wf_oos_max_dd_pct": 65.75,
+      "wf_oos_sharpe": 0.0,
+      "wf_oos_expectancy_r": 0.0068,
+      "wf_alt_label": "Alpaca $0.05/leg Fee",
+      "wf_alt_cagr_pct": -4.12,
+      "holdout_cagr_pct": -8.61,
+      "holdout_max_dd_pct": 38.7,
+      "holdout_sharpe": -0.11,
+      "holdout_alt_cagr_pct": -14.23,
+      "sensitivity_passed": false,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 2292.48,
+      "mc_p90_12m_equity_usd": 3647.65,
+      "beats_spy_risk_adj": false,
+      "promoted_strict": false,
+      "failure_modes": [
+        "NON_POSITIVE_HOLDOUT_EXPECTANCY (-0.021R, CAGR -8.6%).",
+        "PARAMETER_FRAGILITY: Fragile peak: trail_pct (-15% -> 0.238) flipped expectancy negative (-0.010R).",
+        "BELOW_2X_SPY_CAGR_HURDLE (WF -6.7%, HO -8.6%, MC Med -8.3% vs 2x SPY 33.0%)."
+      ]
+    },
+    "G": {
+      "name": "Dual Momentum ETF Rotation (Antonacci/Faber)",
+      "family": "Underlying ETF",
+      "locked_params": {
+        "mom_lookback": 210,
+        "top_k": 3,
+        "trend_sma": 200
+      },
+      "wf_oos_cagr_pct": 7.28,
+      "wf_oos_max_dd_pct": 22.31,
+      "wf_oos_sharpe": 0.42,
+      "wf_oos_expectancy_r": 0.0476,
+      "wf_alt_label": "BIL T-Bill Cash Sweep",
+      "wf_alt_cagr_pct": 9.15,
+      "holdout_cagr_pct": 21.12,
+      "holdout_max_dd_pct": 39.29,
+      "holdout_sharpe": 0.73,
+      "holdout_alt_cagr_pct": 21.16,
+      "sensitivity_passed": true,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 2732.99,
+      "mc_p90_12m_equity_usd": 3671.14,
+      "beats_spy_risk_adj": false,
+      "promoted_strict": false,
+      "failure_modes": [
+        "BELOW_2X_SPY_CAGR_HURDLE (WF +7.3%, HO +21.1%, MC Med +9.3% vs 2x SPY 33.0%)."
+      ]
+    },
+    "H": {
+      "name": "Trend-Filtered RSI(2) Mean Reversion (Connors)",
+      "family": "Underlying ETF",
+      "locked_params": {
+        "trend_len": 150,
+        "rsi_entry": 10.0,
+        "exit_sma_len": 3
+      },
+      "wf_oos_cagr_pct": 0.95,
+      "wf_oos_max_dd_pct": 12.72,
+      "wf_oos_sharpe": 0.16,
+      "wf_oos_expectancy_r": 0.0008,
+      "wf_alt_label": "BIL T-Bill Cash Sweep",
+      "wf_alt_cagr_pct": 4.03,
+      "holdout_cagr_pct": 5.48,
+      "holdout_max_dd_pct": 8.7,
+      "holdout_sharpe": 0.73,
+      "holdout_alt_cagr_pct": 8.89,
+      "sensitivity_passed": false,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 2557.98,
+      "mc_p90_12m_equity_usd": 2786.66,
+      "beats_spy_risk_adj": false,
+      "promoted_strict": false,
+      "failure_modes": [
+        "PARAMETER_FRAGILITY: Fragile peak: exit_sma_len (-15% -> 2) flipped expectancy negative (-0.000R).",
+        "BELOW_2X_SPY_CAGR_HURDLE (WF +0.9%, HO +5.5%, MC Med +2.3% vs 2x SPY 33.0%)."
+      ]
+    },
+    "I": {
+      "name": "Cross-Asset Vol-Targeted Trend (Donchian/ATR)",
+      "family": "Underlying ETF",
+      "locked_params": {
+        "donchian_len": 55,
+        "atr_mult": 3.8,
+        "target_vol": 0.08
+      },
+      "wf_oos_cagr_pct": 7.54,
+      "wf_oos_max_dd_pct": 15.61,
+      "wf_oos_sharpe": 0.68,
+      "wf_oos_expectancy_r": 0.0303,
+      "wf_alt_label": "BIL T-Bill Cash Sweep",
+      "wf_alt_cagr_pct": 10.09,
+      "holdout_cagr_pct": 16.28,
+      "holdout_max_dd_pct": 10.88,
+      "holdout_sharpe": 1.19,
+      "holdout_alt_cagr_pct": 17.17,
+      "sensitivity_passed": true,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 2724.93,
+      "mc_p90_12m_equity_usd": 3219.44,
+      "beats_spy_risk_adj": false,
+      "promoted_strict": false,
+      "failure_modes": [
+        "BELOW_2X_SPY_CAGR_HURDLE (WF +7.5%, HO +16.3%, MC Med +9.0% vs 2x SPY 33.0%)."
+      ]
+    },
+    "J": {
+      "name": "SMA-Gated 2x Leveraged ETF Trend (SSO/QLD)",
+      "family": "Underlying ETF",
+      "locked_params": {
+        "sma_len": 150,
+        "vol_cap": 0.4,
+        "qld_share": 0.75
+      },
+      "wf_oos_cagr_pct": 26.42,
+      "wf_oos_max_dd_pct": 37.18,
+      "wf_oos_sharpe": 0.97,
+      "wf_oos_expectancy_r": 0.1934,
+      "wf_alt_label": "BIL T-Bill Cash Sweep",
+      "wf_alt_cagr_pct": 31.07,
+      "holdout_cagr_pct": 27.44,
+      "holdout_max_dd_pct": 19.58,
+      "holdout_sharpe": 0.94,
+      "holdout_alt_cagr_pct": 28.08,
+      "sensitivity_passed": false,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity_usd": 3155.35,
+      "mc_p90_12m_equity_usd": 4508.01,
+      "beats_spy_risk_adj": false,
+      "promoted_strict": false,
+      "failure_modes": [
+        "PARAMETER_FRAGILITY: Fragile peak: sma_len (-15%) dropped PF 9.79 -> 5.47 (>40% drop).",
+        "BELOW_2X_SPY_CAGR_HURDLE (WF +26.4%, HO +27.4%, MC Med +26.2% vs 2x SPY 33.0%)."
+      ]
+    }
+  },
+  "combos": [
+    {
+      "name": "Combo K1: 50% G + 50% H (BIL Sweep)",
+      "description": "Unlevered diversified blend: Dual Momentum + Connors RSI(2) + T-bill idle cash.",
+      "wf_ending_equity": 3558.22,
+      "wf_cagr_pct": 5.62,
+      "wf_max_dd_pct": 12.79,
+      "wf_sharpe": 0.48,
+      "ho_ending_equity": 3146.19,
+      "ho_cagr_pct": 16.56,
+      "ho_max_dd_pct": 20.61,
+      "ho_sharpe": 0.91,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity": 2697.05,
+      "mc_p90_12m_equity": 3194.4
+    },
+    {
+      "name": "Combo K2: BIL T-Bills + D Overlay ($0.05 fee)",
+      "description": "100% cash parked in BIL T-bills + 45-75 DTE Credit Spreads on top (Alpaca fees).",
+      "wf_ending_equity": 2334.23,
+      "wf_cagr_pct": -1.06,
+      "wf_max_dd_pct": 35.68,
+      "wf_sharpe": 0.01,
+      "ho_ending_equity": 2966.97,
+      "ho_cagr_pct": 12.09,
+      "ho_max_dd_pct": 22.83,
+      "ho_sharpe": 0.63,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity": 2570.9,
+      "mc_p90_12m_equity": 3189.77
+    },
+    {
+      "name": "Combo K3: 50% J + 25% G + 25% H (BIL Sweep)",
+      "description": "Asymmetric barbell: SMA-gated 2x core + Dual Momentum + RSI(2) + T-bill cash.",
+      "wf_ending_equity": 6814.68,
+      "wf_cagr_pct": 16.8,
+      "wf_max_dd_pct": 20.76,
+      "wf_sharpe": 0.95,
+      "ho_ending_equity": 3442.12,
+      "ho_cagr_pct": 23.76,
+      "ho_max_dd_pct": 13.59,
+      "ho_sharpe": 1.18,
+      "mc_prob_ruin_pct": 0.0,
+      "mc_median_12m_equity": 2947.48,
+      "mc_p90_12m_equity": 3694.68
+    }
+  ]
+}
